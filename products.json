@@ -1,0 +1,16 @@
+[
+  {
+    "id": "p1",
+    "name": "Wireless Headphones",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1580894732444-8ecded7900cd",
+    "description": "High-quality wireless headphones with noise cancellation."
+  },
+  {
+    "id": "p2",
+    "name": "Smart Watch",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552",
+    "description": "Stay connected and track your fitness goals on the go."
+  }
+]
